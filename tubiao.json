@@ -1,154 +1,26 @@
 {
-    "version": "1.0",
-    "exportTime": 1751883024849,
-    "rules": [
-        {
-            "id": "53a470f2-3f7e-4096-8f6d-5e31f2726dfb",
-            "name": "节点选择",
-            "regex": "节点选择|Proxy",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Proxy.png",
-            "priority": 1
-        },
-        {
-            "id": "30c8acc4-039b-495c-89a9-c2d44d956b37",
-            "name": "APPLE",
-            "regex": "Apple|苹果服务",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Apple_2.png"
-        },
-        {
-            "id": "a6f63c1d-0139-4c3c-9587-f8f7b52365a7",
-            "name": "telegram",
-            "regex": "Telegra",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Telegram.png"
-        },
-        {
-            "id": "788474b3-5a5c-4954-b0e7-b0035203cd4f",
-            "name": "bilibili",
-            "regex": "BiliBili",
-            "iconType": "URL",
-            "iconData": "https:\\/\\/raw.githubusercontent.com\\/lige47\\/QuanX-icon-rule\\/main\\/icon\\/bilibili.png"
-        },
-        {
-            "id": "630e894c-4f46-47db-a24a-5f0dcdfcc03b",
-            "name": "Youtubr",
-            "regex": "YouTube",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/YouTube.png"
-        },
-        {
-            "id": "2cb122fa-fb82-4e0c-ae2b-ddee8761fe3c",
-            "name": "LineTv",
-            "regex": "LineTv",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Line.png"
-        },
-        {
-            "id": "66ffed50-5ebe-436c-affd-b6ea1655054b",
-            "name": "Tiktok",
-            "regex": "Tiktok",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/TikTok.png"
-        },
-        {
-            "id": "ede70f7e-aaf6-4a93-95cb-6d3c5869420b",
-            "name": "Nf",
-            "regex": "Netflix",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Netflix.png"
-        },
-        {
-            "id": "ec6f3321-e767-4b99-8359-a53670954450",
-            "name": "Google",
-            "regex": "Google",
-            "iconType": "URL",
-            "iconData": "https:\\/\\/raw.githubusercontent.com\\/lige47\\/QuanX-icon-rule\\/main\\/icon\\/google(1).png"
-        },
-        {
-            "id": "ffb538b4-1d16-4e7d-bf50-70cd7b4ea3c2",
-            "name": "Microsoft",
-            "regex": "Microsoft",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Microsoft.png"
-        },
-        {
-            "id": "0d44ff6f-44b7-402a-88be-8b89c685b935",
-            "name": "Twitter",
-            "regex": "Twitter",
-            "iconType": "URL",
-            "iconData": "https:\\/\\/raw.githubusercontent.com\\/lige47\\/QuanX-icon-rule\\/main\\/icon\\/twitter(2).png"
-        },
-        {
-            "id": "fa43ff3f-6ed7-44ec-a6e6-06ef91a9a2f4",
-            "name": "internet",
-            "regex": "International-Media",
-            "iconType": "URL",
-            "iconData": "https:\\/\\/raw.githubusercontent.com\\/lige47\\/QuanX-icon-rule\\/main\\/icon\\/189.png"
-        },
-        {
-            "id": "355d6206-afed-4467-8233-44fd5ad27dd1",
-            "name": "ChatGPT",
-            "regex": "ChatGPT",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/ChatGPT.png"
-        },
-        {
-            "id": "2f60a341-5071-4b12-b497-e7b39a3fd257",
-            "name": "国内分流|China-Website",
-            "regex": "国内分流|China-Website",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Streaming!CN.png"
-        },
-        {
-            "id": "7f0f3906-bdea-4ec0-8a63-458087cc94ff",
-            "name": "国内媒体",
-            "regex": "国内媒体|Bilibili",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/bilibili_3.png"
-        },
-        {
-            "id": "f2204d7b-c438-4b0b-9706-f340166c7e76",
-            "name": "广告过滤",
-            "regex": "广告过滤|Hijacking",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Advertising.png"
-        },
-        {
-            "id": "253bb501-6e03-43a1-8a54-85cdf55e0b30",
-            "name": "海外媒体",
-            "regex": "海外媒体",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/youtube.svg"
-        },
-        {
-            "id": "5eb441cb-87ec-4100-af3e-4ba25af786cd",
-            "name": "迪士尼",
-            "regex": "Disney|迪士尼",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Disney+.png"
-        },
-        {
-            "id": "ae315b66-688f-4fe7-981c-05867ca9a308",
-            "name": "其他分流",
-            "regex": "其他分流|Final",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/World_Map.png"
-        },
-        {
-            "id": "697fb4d1-7726-4c5c-b047-542be84f2e4e",
-            "name": "自动选择",
-            "regex": "自动选择",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
-        },
-        {
-            "id": "de1f2782-393f-4248-bcc9-2b83d3cda50b",
-            "name": "故障转移",
-            "regex": "故障转移",
-            "iconType": "URL",
-            "iconData": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/ambulance.svg"
-        }
-    ]
+  "name": "自用策略图标",
+  "icons": [
+    { "name": "节点选择", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Proxy.png" },
+    { "name": "自动选择", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Auto.png" },
+    { "name": "故障转移", "url": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/ambulance.svg" },
+    { "name": "Apple", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Apple_2.png" },
+    { "name": "Google", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Google.png" },
+    { "name": "Microsoft", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Microsoft.png" },
+    { "name": "Telegram", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Telegram.png" },
+    { "name": "Twitter", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Twitter.png" },
+    { "name": "YouTube", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/YouTube.png" },
+    { "name": "Netflix", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Netflix.png" },
+    { "name": "Disney+", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Disney+.png" },
+    { "name": "TikTok", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/TikTok.png" },
+    { "name": "Line", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Line.png" },
+    { "name": "ChatGPT", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/ChatGPT.png" },
+    { "name": "Bilibili", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/bilibili.png" },
+    { "name": "国内媒体", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/bilibili_3.png" },
+    { "name": "国内分流", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Streaming!CN.png" },
+    { "name": "海外媒体", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Streaming.png" },
+    { "name": "国际媒体", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Global.png" },
+    { "name": "广告过滤", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Advertising.png" },
+    { "name": "其他分流", "url": "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/World_Map.png" }
+  ]
 }
